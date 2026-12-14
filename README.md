@@ -22,8 +22,6 @@ powershell -ExecutionPolicy Bypass -File .\tests\test.ps1
 Os valores são os declarados pelo sistema e não comprovam integridade.
 Há perfis de referência apenas para SM-G781B e SM-G780G.
 
-## Próximos passos
-- [x] Testado no SM-G781B (Android 13)
-- [ ] Relatório HTML
-- [ ] Comparar duas coletas
 
+##obs
+-  Testado no SM-G781B (Android 13)
